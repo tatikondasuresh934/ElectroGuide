@@ -1,14 +1,14 @@
-# ElectroGuide AI ⚡
+# ElectroGuide  
 
-**An AI-powered platform for learning electronics and building hardware projects.**
+**platform for learning electronics and building hardware projects.**
 
-ElectroGuide AI is a project I'm developing to make electronics easier to learn and work with. The idea came from a common problem: when building an electronics project, we often have to visit different websites to understand components, find circuit connections, get code, and learn how everything works.
+ElectroGuide  is a project I'm developing to make electronics easier to learn and work with. The idea came from a common problem: when building an electronics project, we often have to visit different websites to understand components, find circuit connections, get code, and learn how everything works.
 
 I wanted to bring these things together in one platform.
 
-With ElectroGuide AI, users can explore electronics projects, learn about the components used in them, get AI-based guidance, and work with an interactive circuit-building environment.
+With ElectroGuide , users can explore electronics projects, learn about the components used in them, get AI-based guidance, and work with an interactive circuit-building environment.
 
-## What can you do with ElectroGuide AI?
+## What can you do with ElectroGuide ?
 
 - **Explore projects:** Search for electronics projects and devices such as drones, robots, and IoT systems.
 - **Learn about components:** Understand what each component does and why it is used in a project.
