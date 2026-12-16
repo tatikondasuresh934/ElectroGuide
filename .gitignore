@@ -1,0 +1,12 @@
+# Secrets and local environment settings
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases and runtime data (keep the supplied demo database if needed)

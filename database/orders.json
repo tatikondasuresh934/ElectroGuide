@@ -1,0 +1,242 @@
+[
+  {
+    "order_id": 1,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "suresh's house (220), kurnool ,andhra",
+    "items": [
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 1
+      }
+    ],
+    "total": 650.0,
+    "created_at": "2026-12-15T23:06:55+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 2,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "suresh's house (220), kurnool ,andhra",
+    "items": [
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 1
+      }
+    ],
+    "total": 650.0,
+    "created_at": "2026-12-15T23:07:14+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 3,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "iiitdmk",
+    "items": [
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 1
+      }
+    ],
+    "total": 650.0,
+    "created_at": "2026-12-15T23:07:45+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 4,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "iiit,kurnool,andhrapradhesh,7574",
+    "items": [
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 1
+      }
+    ],
+    "total": 650.0,
+    "created_at": "2026-12-15T23:08:59+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 5,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "iiit,kurnool,andhrapradhesh,7574",
+    "items": [
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 2
+      }
+    ],
+    "total": 1300.0,
+    "created_at": "2026-12-15T23:14:34+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 6,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "house,dsgdgs,agdgd,0986",
+    "items": [
+      {
+        "id": "esp32",
+        "name": "ESP32 DevKit",
+        "unit_price": 450,
+        "quantity": 1
+      }
+    ],
+    "total": 450.0,
+    "created_at": "2026-12-15T23:26:21+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 7,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "house,dsgdgs,agdgd,0986",
+    "items": [
+      {
+        "id": "esp32",
+        "name": "ESP32 DevKit",
+        "unit_price": 450,
+        "quantity": 1
+      }
+    ],
+    "total": 450.0,
+    "created_at": "2026-12-15T23:26:31+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 8,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7672881278",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "iiitmk",
+    "items": [
+      {
+        "id": "esp32",
+        "name": "ESP32 DevKit",
+        "unit_price": 450,
+        "quantity": 1
+      }
+    ],
+    "total": 450.0,
+    "created_at": "2026-12-15T23:26:47+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 9,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7671881278",
+    "email": "tatikondasuresh7671@gmail.com",
+    "address": "house",
+    "items": [
+      {
+        "id": "esp32",
+        "name": "ESP32 DevKit",
+        "unit_price": 450,
+        "quantity": 1
+      },
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 1
+      }
+    ],
+    "total": 1100.0,
+    "created_at": "2026-12-16T00:23:30+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 10,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "6456789",
+    "email": "tatikondasuresh7671@gmail.com",
+    "address": "shlshrowhohas",
+    "items": [
+      {
+        "id": "pump",
+        "name": "Mini DC Water Pump",
+        "unit_price": 180,
+        "quantity": 1
+      }
+    ],
+    "total": 180.0,
+    "created_at": "2026-12-16T09:01:23+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 11,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "234567889",
+    "email": "tatikondasuresh934@gmail.com",
+    "address": "iiitdmk",
+    "items": [
+      {
+        "id": "arduino-uno",
+        "name": "Arduino Uno R3",
+        "unit_price": 650,
+        "quantity": 1
+      }
+    ],
+    "total": 650.0,
+    "created_at": "2026-12-16T10:34:17+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 12,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7671881278",
+    "email": "tatikondasuresh7671@gmail.com",
+    "address": "qwertyulkjhgfd",
+    "items": [
+      {
+        "id": "pump",
+        "name": "Mini DC Water Pump",
+        "unit_price": 180,
+        "quantity": 1
+      }
+    ],
+    "total": 180.0,
+    "created_at": "2026-12-16T21:48:53+05:30",
+    "status": "Demo order received"
+  },
+  {
+    "order_id": 13,
+    "customer_name": "Suresh Tatikonda",
+    "phone": "7671881278",
+    "email": "tatikondasuresh7671@gmail.com",
+    "address": "sdfghjnbdvhgbfvh",
+    "items": [
+      {
+        "id": "pump",
+        "name": "Mini DC Water Pump",
+        "unit_price": 180,
+        "quantity": 2
+      }
+    ],
+    "total": 360.0,
+    "created_at": "2026-12-16T21:50:34+05:30",
+    "status": "Demo order received"
+  }
+]
